@@ -1,0 +1,143 @@
+@font-face {
+  font-family: "Cocogoose-Bold";
+  src: url(fonts/cocogoose/Cocogoose-Pro-Bold-trial.ttf) format(truetype);
+}
+
+@font-face {
+  font-family: "Roboto-Light";
+  src: url(fonts/roboto/Roboto-Light.ttf) format(truetype);
+}
+
+@font-face {
+  font-family: "Roboto";
+  src: url(fonts/roboto/Roboto-Medium.ttf) format(truetype);
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.line {
+  height: 1px;
+  background-color: #ffffff;
+  width: 150%;
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: 0px;
+}
+
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+}
+body {
+  background-color: #000000;
+}
+
+h1 {
+  color: #ffffff;
+  font-family: "Cocogoose-Bold";
+  font-size: 350%;
+  margin-bottom: -10px;
+  margin-top: 150px;
+}
+
+h2.subtitle {
+  color: #ffffff;
+  font-family: "Roboto-Light";
+  margin-top: 0%;
+  opacity: 75%;
+  font-size: 200%;
+  margin-bottom: 0px;
+}
+h2 {
+  color: #ffffff;
+  font-family: "Roboto";
+  margin-top: 0%;
+  opacity: 100%;
+  font-size: 200%;
+  margin-bottom: 0px;
+}
+main {
+  color: #ffffff;
+  font-family: "Roboto";
+}
+.social {
+  color: #ffffff;
+  font-family: "Roboto-Light";
+  font-size: 20px;
+}
+.social p {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.pfp {
+  display: block;
+  border-radius: 50%;
+  margin-right: 0px;
+  margin-left: 0px;
+  margin-bottom: 10px;
+  margin-top: 50px;
+  width: 200px;
+}
+.title {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 20px;
+  margin-top: -10px;
+}
+.Bloco1 {
+  max-width: 700px;
+}
+.Bloco2 {
+  display: ;
+}
+.line-hor {
+  border-left: 1px solid white;
+}
+nav a {
+  color: black;
+  background-color: #c9c9c9;
+  border-radius: 20px;
+  padding-top: 5px;
+  padding-bottom: 5px;
+  padding-left: 40px;
+  padding-right: 40px;
+  margin-top: 10px;
+  margin-bottom: 20px;
+  font-family: "Roboto";
+  border: none;
+  font-size: 30px;
+  text-decoration: none;
+}
+nav a:hover {
+  background-color: #272727;
+  color: #ffffff;
+  box-shadow: 2px 2px 5px rgba(255, 255, 255, 0.286);
+  transition: all 0.3s ease;
+}
+
+header,
+main {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 20px 0;
+}
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+main {
+  display: flex;
+  gap: 50px;
+}
+@media (max-width: 768px) {
+  main {
+    flex-direction: column;
+  }
+}
